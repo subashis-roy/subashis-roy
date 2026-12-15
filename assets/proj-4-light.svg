@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="154" viewBox="0 0 432 154" role="img" aria-label="openwrite">
+  <style>
+    @keyframes sqIn {
+      0% { opacity: 0; transform: scale(0.4); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    .sq { transform-box: fill-box; transform-origin: center; animation: sqIn 0.35s ease-out both; }
+    @media (prefers-reduced-motion: reduce) { .sq { animation: none !important; opacity: 1 !important; } }
+  </style>
+  <rect x="0.5" y="0.5" width="431" height="153" rx="12" fill="#fafbfc" stroke="#d0d7de"/>
+
+  <!-- Repo glyph + name -->
+  <rect x="20" y="20" width="12" height="14" rx="2" fill="none" stroke="#57606a" stroke-width="1.4"/>
+  <line x1="23" y1="25" x2="29" y2="25" stroke="#57606a" stroke-width="1.2"/>
+  <line x1="23" y1="29" x2="28" y2="29" stroke="#57606a" stroke-width="1.2"/>
+
+  <text x="40" y="31" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700" fill="#0d1117">openwrite</text>
+  <rect x="380" y="22" width="7" height="7" rx="1.5" fill="#8b949e" class="sq" style="animation-delay:0.40s"/>
+  <rect x="392" y="22" width="7" height="7" rx="1.5" fill="#484f58" class="sq" style="animation-delay:0.52s"/>
+  <rect x="404" y="22" width="7" height="7" rx="1.5" fill="#0d1117" class="sq" style="animation-delay:0.64s"/>
+
+  <!-- Description -->
+  <text x="20" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#24292f">Open-source writing environment built for structured</text>
+  <text x="20" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#24292f">technical and academic drafting.</text>
+
+  <!-- Bottom metadata -->
+  <line x1="20" y1="102" x2="412" y2="102" stroke="#e5e7eb"/>
+  <rect x="20" y="120" width="8" height="8" rx="1.5" fill="#0d1117"/>
+  <text x="34" y="128" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#24292f">Python</text>
+  <g>
+      <rect x="122" y="114" width="63.6" height="20" rx="4" fill="#eef1f4" stroke="#d0d7de"/>
+      <text x="153.8" y="128" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606a">Writing</text>
+    </g>
+  <g>
+      <rect x="193.6" y="114" width="70.4" height="20" rx="4" fill="#eef1f4" stroke="#d0d7de"/>
+      <text x="228.8" y="128" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606a">Academic</text>
+    </g>
+  <g>
+      <rect x="272" y="114" width="63.6" height="20" rx="4" fill="#eef1f4" stroke="#d0d7de"/>
+      <text x="303.8" y="128" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606a">Tooling</text>
+    </g>
+  
+</svg>

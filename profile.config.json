@@ -1,0 +1,77 @@
+{
+  "username": "subashis-roy",
+  "displayName": "SUBASHIS",
+  "subtitle": "Researcher & Lecturer · AI, Computer Vision & Systems",
+  "location": "Research · Teaching · Open Source",
+  "accent": "monochrome",
+  "about": [
+    {
+      "hash": "a9c4e12",
+      "ref": "HEAD -> main",
+      "message": "researching multimodal vision-language models for medical imaging (medvision-llm)",
+      "when": "now"
+    },
+    {
+      "hash": "7f3b8d1",
+      "message": "building small language model voice workflows and local-first tools (vox-task-slm)",
+      "when": "active"
+    },
+    {
+      "hash": "4e91c05",
+      "message": "developing computer vision pipelines and real-time camera utilities (open-vision-cam)",
+      "when": "active"
+    },
+    {
+      "hash": "2d8a6f3",
+      "message": "creating academic writing and paper workflow tools (paperflow, openwrite)",
+      "when": "ongoing"
+    },
+    {
+      "hash": "1b5e9a0",
+      "message": "init: Researcher & Lecturer — teaching, mentoring, and shipping open-source code",
+      "when": "init"
+    }
+  ],
+  "stack": [
+    { "code": "PY", "label": "Python" },
+    { "code": "JS", "label": "JavaScript" },
+    { "code": "TS", "label": "TypeScript" },
+    { "code": "PT", "label": "PyTorch" },
+    { "code": "CV", "label": "OpenCV" },
+    { "code": "AI", "label": "LLMs / VLMs" },
+    { "code": "RC", "label": "React" },
+    { "code": "SH", "label": "Linux / Shell" }
+  ],
+  "repoFallbacks": {
+    "medvision-llm": {
+      "description": "Multimodal vision-language model research and experimentation for medical imaging analysis.",
+      "language": "Python",
+      "tags": ["VLM", "Medical AI", "Research"]
+    },
+    "paperflow": {
+      "description": "Streamlined workflow workspace for reading, organising, and synthesising academic papers.",
+      "language": "JavaScript",
+      "tags": ["Research", "Web", "Productivity"]
+    },
+    "openwrite": {
+      "description": "Open-source writing environment built for structured technical and academic drafting.",
+      "language": "Python",
+      "tags": ["Writing", "Academic", "Tooling"]
+    },
+    "open-vision-cam-": {
+      "description": "Real-time computer vision camera pipeline for experimentation and live visual inference.",
+      "language": "Python",
+      "tags": ["Computer Vision", "OpenCV", "Camera"]
+    },
+    "vox-task-slm": {
+      "description": "Voice-driven task management powered by compact, local-first small language models.",
+      "language": "Python",
+      "tags": ["SLM", "Voice", "LLM"]
+    },
+    "audio-pulse-3d": {
+      "description": "Interactive 3D audio visualiser reacting dynamically to live sound frequencies in the browser.",
+      "language": "JavaScript",
+      "tags": ["3D", "WebGL", "Audio"]
+    }
+  }
+}
