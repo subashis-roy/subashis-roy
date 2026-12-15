@@ -21,46 +21,174 @@ const AVATAR_MATRIX_PATH = path.join(ASSETS_DIR, 'avatar-matrix.json');
 const FONT_MONO = "'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace";
 const FONT_SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif";
 
-const THEMES = {
-  dark: {
-    bg: '#0b0d10',
-    surface: '#12161c',
-    border: '#242a32',
-    borderSoft: '#1b2028',
-    ink: '#f0f6fc',
-    inkSoft: '#c9d1d9',
-    muted: '#8b949e',
-    dim: '#484f58',
-    badgeBg: '#161b22',
-    badgeBorder: '#30363d',
-    // 5-step monochrome square ramp (empty -> brightest)
-    ramp: ['#161b22', '#30363d', '#6e7681', '#b1bac4', '#f0f6fc'],
-    // Portrait shades (dark mode: bright squares on pure dark)
-    portraitBg: '#07090b',
-    portraitLow: 18,
-    portraitHigh: 245,
-    invertPortrait: false
+const PALETTES = {
+  coral: {
+    dark: {
+      accent: '#fb7185',
+      accentBright: '#fda4af',
+      ramp: ['#161b22', '#4c1124', '#9f1239', '#e11d48', '#fb7185'],
+      waffle: ['#fb7185', '#e11d48', '#9f1239', '#522230', '#2d1c22'],
+      portraitBg: '#090608',
+      portraitStops: [[12, 6, 9], [159, 18, 57], [251, 113, 133], [255, 228, 232]]
+    },
+    light: {
+      accent: '#e11d48',
+      accentBright: '#be123c',
+      ramp: ['#ebedf0', '#fecdd3', '#fda4af', '#fb7185', '#e11d48'],
+      waffle: ['#e11d48', '#fb7185', '#fda4af', '#d6b4bc', '#e5e7eb'],
+      portraitBg: '#fdf2f4',
+      portraitStops: [[42, 10, 20], [159, 18, 57], [244, 114, 134], [255, 241, 242]]
+    }
   },
-  light: {
-    bg: '#fafbfc',
-    surface: '#f3f4f6',
-    border: '#d0d7de',
-    borderSoft: '#e5e7eb',
-    ink: '#0d1117',
-    inkSoft: '#24292f',
-    muted: '#57606a',
-    dim: '#8c959f',
-    badgeBg: '#eef1f4',
-    badgeBorder: '#d0d7de',
-    // 5-step monochrome square ramp (empty -> darkest)
-    ramp: ['#ebedf0', '#c9d1d9', '#8b949e', '#484f58', '#0d1117'],
-    // Portrait shades (light mode: dark ink squares on clean light surface)
-    portraitBg: '#f3f4f6',
-    portraitLow: 243,
-    portraitHigh: 15,
-    invertPortrait: true
+  amber: {
+    dark: {
+      accent: '#f59e0b',
+      accentBright: '#fcd34d',
+      ramp: ['#161b22', '#451a03', '#92400e', '#d97706', '#f59e0b'],
+      waffle: ['#f59e0b', '#d97706', '#92400e', '#4f3318', '#2a2117'],
+      portraitBg: '#090805',
+      portraitStops: [[12, 9, 5], [146, 64, 14], [245, 158, 11], [254, 243, 199]]
+    },
+    light: {
+      accent: '#d97706',
+      accentBright: '#b45309',
+      ramp: ['#ebedf0', '#fde68a', '#fcd34d', '#f59e0b', '#d97706'],
+      waffle: ['#d97706', '#f59e0b', '#fbbf24', '#d6c39e', '#e5e7eb'],
+      portraitBg: '#fffbeb',
+      portraitStops: [[38, 22, 6], [146, 64, 14], [234, 160, 40], [255, 251, 235]]
+    }
+  },
+  emerald: {
+    dark: {
+      accent: '#10b981',
+      accentBright: '#6ee7b7',
+      ramp: ['#161b22', '#064e3b', '#047857', '#059669', '#10b981'],
+      waffle: ['#10b981', '#059669', '#047857', '#1a4236', '#1a2723'],
+      portraitBg: '#050a08',
+      portraitStops: [[6, 13, 10], [4, 120, 87], [16, 185, 129], [209, 250, 229]]
+    },
+    light: {
+      accent: '#059669',
+      accentBright: '#047857',
+      ramp: ['#ebedf0', '#a7f3d0', '#6ee7b7', '#34d399', '#059669'],
+      waffle: ['#059669', '#10b981', '#6ee7b7', '#b3d8cb', '#e5e7eb'],
+      portraitBg: '#ecfdf5',
+      portraitStops: [[6, 36, 26], [4, 120, 87], [52, 211, 153], [236, 253, 245]]
+    }
+  },
+  cyan: {
+    dark: {
+      accent: '#38bdf8',
+      accentBright: '#bae6fd',
+      ramp: ['#161b22', '#0c4a6e', '#0369a1', '#0284c7', '#38bdf8'],
+      waffle: ['#38bdf8', '#0284c7', '#0369a1', '#1c3f57', '#18242e'],
+      portraitBg: '#06090d',
+      portraitStops: [[7, 11, 16], [3, 105, 161], [56, 189, 248], [224, 242, 254]]
+    },
+    light: {
+      accent: '#0284c7',
+      accentBright: '#0369a1',
+      ramp: ['#ebedf0', '#bae6fd', '#7dd3fc', '#38bdf8', '#0284c7'],
+      waffle: ['#0284c7', '#38bdf8', '#7dd3fc', '#b4d4e6', '#e5e7eb'],
+      portraitBg: '#f0f9ff',
+      portraitStops: [[8, 30, 48], [3, 105, 161], [56, 189, 248], [240, 249, 255]]
+    }
+  },
+  crimson: {
+    dark: {
+      accent: '#ef4444',
+      accentBright: '#fca5a5',
+      ramp: ['#161b22', '#450a0a', '#991b1b', '#dc2626', '#ef4444'],
+      waffle: ['#ef4444', '#dc2626', '#991b1b', '#4c1d1d', '#291a1a'],
+      portraitBg: '#0a0505',
+      portraitStops: [[12, 5, 5], [153, 27, 27], [239, 68, 68], [254, 226, 226]]
+    },
+    light: {
+      accent: '#dc2626',
+      accentBright: '#b91c1c',
+      ramp: ['#ebedf0', '#fecaca', '#fca5a5', '#f87171', '#dc2626'],
+      waffle: ['#dc2626', '#ef4444', '#fca5a5', '#d6b4b4', '#e5e7eb'],
+      portraitBg: '#fef2f2',
+      portraitStops: [[42, 10, 10], [153, 27, 27], [239, 68, 68], [254, 242, 242]]
+    }
+  },
+  monochrome: {
+    dark: {
+      accent: '#f0f6fc',
+      accentBright: '#ffffff',
+      ramp: ['#161b22', '#30363d', '#6e7681', '#b1bac4', '#f0f6fc'],
+      waffle: ['#f0f6fc', '#b1bac4', '#6e7681', '#30363d', '#161b22'],
+      portraitBg: '#07090b',
+      portraitStops: [[8, 8, 8], [96, 96, 96], [190, 190, 190], [248, 248, 248]]
+    },
+    light: {
+      accent: '#0d1117',
+      accentBright: '#000000',
+      ramp: ['#ebedf0', '#c9d1d9', '#8b949e', '#484f58', '#0d1117'],
+      waffle: ['#0d1117', '#484f58', '#8b949e', '#c9d1d9', '#ebedf0'],
+      portraitBg: '#f3f4f6',
+      portraitStops: [[22, 22, 22], [100, 100, 100], [185, 185, 185], [243, 244, 246]]
+    }
   }
 };
+
+function buildThemes(accentName = 'coral') {
+  const p = PALETTES[accentName] || PALETTES.coral;
+  return {
+    dark: {
+      bg: '#0b0d10',
+      surface: '#12161c',
+      border: '#242a32',
+      borderSoft: '#1b2028',
+      ink: '#f0f6fc',
+      inkSoft: '#c9d1d9',
+      muted: '#8b949e',
+      dim: '#484f58',
+      badgeBg: '#161b22',
+      badgeBorder: '#30363d',
+      accent: p.dark.accent,
+      accentBright: p.dark.accentBright,
+      ramp: p.dark.ramp,
+      waffle: p.dark.waffle,
+      portraitBg: p.dark.portraitBg,
+      portraitStops: p.dark.portraitStops,
+      isLight: false
+    },
+    light: {
+      bg: '#fafbfc',
+      surface: '#f3f4f6',
+      border: '#d0d7de',
+      borderSoft: '#e5e7eb',
+      ink: '#0d1117',
+      inkSoft: '#24292f',
+      muted: '#57606a',
+      dim: '#8c959f',
+      badgeBg: '#eef1f4',
+      badgeBorder: '#d0d7de',
+      accent: p.light.accent,
+      accentBright: p.light.accentBright,
+      ramp: p.light.ramp,
+      waffle: p.light.waffle,
+      portraitBg: p.light.portraitBg,
+      portraitStops: p.light.portraitStops,
+      isLight: true
+    }
+  };
+}
+
+function sampleGradient(stops, t) {
+  const clamped = Math.max(0, Math.min(1, t));
+  const scaled = clamped * (stops.length - 1);
+  const idx = Math.min(stops.length - 2, Math.floor(scaled));
+  const frac = scaled - idx;
+  const a = stops[idx];
+  const b = stops[idx + 1];
+  return [
+    Math.round(a[0] + (b[0] - a[0]) * frac),
+    Math.round(a[1] + (b[1] - a[1]) * frac),
+    Math.round(a[2] + (b[2] - a[2]) * frac)
+  ];
+}
 
 // 5x7 dot-matrix bitmap font for uppercase letters, digits, and space
 const GLYPHS = {
@@ -319,18 +447,12 @@ function renderHero(config, matrix, theme) {
         const mask = Array.isArray(entry) ? entry[1] : (lum > 0.04 ? 1 : 0);
         if (mask < 0.06) continue;
 
-        let shade;
-        if (theme.invertPortrait) {
-          // Light mode: crisp positive halftone portrait (dark hair/glasses, light skin)
-          const pos = 22 + lum * 212;
-          // Blend towards light frame bg (#f3f4f6 = 243) at vignette edges
-          shade = Math.round(243 - (243 - pos) * mask);
-        } else {
-          // Dark mode: positive monochrome portrait fading cleanly into #07090b (8)
-          const pos = 20 + lum * 228;
-          shade = Math.round(8 + (pos - 8) * mask);
-        }
-        const fill = `rgb(${shade},${shade},${shade})`;
+        const rgb = sampleGradient(theme.portraitStops, lum);
+        const bgRgb = theme.isLight ? [253, 242, 244] : [9, 6, 8];
+        const r = Math.round(bgRgb[0] + (rgb[0] - bgRgb[0]) * mask);
+        const g = Math.round(bgRgb[1] + (rgb[1] - bgRgb[1]) * mask);
+        const b = Math.round(bgRgb[2] + (rgb[2] - bgRgb[2]) * mask);
+        const fill = `rgb(${r},${g},${b})`;
         const delay = ((x + y) * 0.011).toFixed(2);
         const rx = (px0 + x * cell).toFixed(1);
         const ry = (py0 + y * cell).toFixed(1);
@@ -403,12 +525,12 @@ function renderHero(config, matrix, theme) {
   <!-- Role & metadata -->
   <g class="meta">
     <text x="${nameX0}" y="156" font-family="${FONT_SANS}" font-size="16" font-weight="600" fill="${theme.ink}">${esc(config.subtitle)}</text>
-    <rect x="${nameX0}" y="176" width="8" height="8" rx="1.5" fill="${theme.ink}"/>
+    <rect x="${nameX0}" y="176" width="8" height="8" rx="1.5" fill="${theme.accent}"/>
     <text x="${nameX0 + 16}" y="184" font-family="${FONT_MONO}" font-size="12.5" fill="${theme.muted}">${esc(config.location)}</text>
 
     <rect x="${nameX0}" y="198" width="166" height="22" rx="4" fill="${theme.badgeBg}" stroke="${theme.badgeBorder}"/>
     <text x="${nameX0 + 10}" y="213" font-family="${FONT_MONO}" font-size="11.5" fill="${theme.inkSoft}">@${esc(config.username)}</text>
-    <rect x="${nameX0 + 148}" y="204" width="6" height="10" rx="1" fill="${theme.ink}" class="cursor"/>
+    <rect x="${nameX0 + 148}" y="204" width="6" height="10" rx="1" fill="${theme.accent}" class="cursor"/>
   </g>
 </svg>`;
 }
@@ -429,7 +551,7 @@ function renderAbout(config, theme) {
   const items = rows.map((item, i) => {
     const y = startY + i * rowH;
     const isHead = i === 0;
-    const nodeFill = isHead ? theme.ink : theme.ramp[3];
+    const nodeFill = isHead ? theme.accent : theme.ramp[3];
     const delay = (0.12 + i * 0.08).toFixed(2);
     const refText = item.ref ? `(${item.ref})` : '';
     const refOffset = refText ? 112 : 0;
@@ -437,7 +559,7 @@ function renderAbout(config, theme) {
     return `<g class="row" style="animation-delay:${delay}s">
       <rect x="27" y="${y - 5}" width="10" height="10" rx="2" fill="${nodeFill}" stroke="${theme.bg}" stroke-width="2"/>
       <text x="52" y="${y + 4}" font-family="${FONT_MONO}" font-size="12.5" fill="${theme.muted}">${esc(item.hash)}</text>
-      ${refText ? `<text x="114" y="${y + 4}" font-family="${FONT_MONO}" font-size="12" font-weight="600" fill="${theme.ink}">${esc(refText)}</text>` : ''}
+      ${refText ? `<text x="114" y="${y + 4}" font-family="${FONT_MONO}" font-size="12" font-weight="600" fill="${theme.accent}">${esc(refText)}</text>` : ''}
       <text x="${114 + refOffset}" y="${y + 4}" font-family="${FONT_SANS}" font-size="13" fill="${isHead ? theme.ink : theme.inkSoft}">${esc(item.message)}</text>
       <text x="${W - 24}" y="${y + 4}" text-anchor="end" font-family="${FONT_MONO}" font-size="11.5" fill="${theme.dim}">${esc(item.when || '')}</text>
     </g>`;
@@ -455,13 +577,13 @@ function renderAbout(config, theme) {
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="${theme.bg}" stroke="${theme.border}"/>
 
   <!-- Header -->
-  <rect x="24" y="21" width="9" height="9" rx="1.5" fill="${theme.ink}"/>
+  <rect x="24" y="21" width="9" height="9" rx="1.5" fill="${theme.accent}"/>
   <text x="41" y="30" font-family="${FONT_MONO}" font-size="13.5" font-weight="700" fill="${theme.ink}">about</text>
   <text x="94" y="30" font-family="${FONT_MONO}" font-size="12" fill="${theme.dim}">git log --graph --oneline</text>
   <line x1="24" y1="43" x2="${W - 24}" y2="43" stroke="${theme.borderSoft}"/>
 
   <!-- Vertical git graph rail -->
-  <line x1="32" y1="${lineTop}" x2="32" y2="${lineBottom}" stroke="${theme.border}" stroke-width="2"/>
+  <line x1="32" y1="${lineTop}" x2="32" y2="${lineBottom}" stroke="${theme.ramp[2]}" stroke-width="2" opacity="0.65"/>
 
   ${items.join('\n  ')}
 </svg>`;
@@ -487,7 +609,7 @@ function renderStack(config, theme) {
     return `<g class="tile" style="animation-delay:${delay}s">
       <rect x="${x}" y="${cardY}" width="${cardW}" height="${cardH}" rx="8" fill="${theme.surface}" stroke="${theme.border}"/>
       <rect x="${cx - 17}" y="${cardY + 12}" width="34" height="28" rx="5" fill="${theme.badgeBg}" stroke="${theme.badgeBorder}"/>
-      <text x="${cx}" y="${cardY + 31}" text-anchor="middle" font-family="${FONT_MONO}" font-size="12.5" font-weight="700" fill="${theme.ink}">${esc(item.code)}</text>
+      <text x="${cx}" y="${cardY + 31}" text-anchor="middle" font-family="${FONT_MONO}" font-size="12.5" font-weight="700" fill="${theme.accent}">${esc(item.code)}</text>
       <text x="${cx}" y="${cardY + 58}" text-anchor="middle" font-family="${FONT_MONO}" font-size="10.5" fill="${theme.muted}">${esc(item.label)}</text>
     </g>`;
   });
@@ -503,7 +625,7 @@ function renderStack(config, theme) {
   </style>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="${theme.bg}" stroke="${theme.border}"/>
 
-  <rect x="24" y="21" width="9" height="9" rx="1.5" fill="${theme.ink}"/>
+  <rect x="24" y="21" width="9" height="9" rx="1.5" fill="${theme.accent}"/>
   <text x="41" y="30" font-family="${FONT_MONO}" font-size="13.5" font-weight="700" fill="${theme.ink}">stack</text>
   <text x="94" y="30" font-family="${FONT_MONO}" font-size="12" fill="${theme.dim}">ls ~/stack | wc -l  # ${stack.length}</text>
 
@@ -570,7 +692,7 @@ function renderStats(stats, theme) {
   // Adjust largest bucket so total equals 60 exactly
   if (cellCounts.length > 0) cellCounts[0] += totalCells - sumCells;
 
-  const langRamp = [theme.ramp[4], theme.ramp[3], theme.ramp[2], theme.ramp[1], theme.ramp[0]];
+  const langRamp = theme.waffle;
   const cellColors = [];
   cellCounts.forEach((count, li) => {
     const col = langRamp[Math.min(li, langRamp.length - 1)];
@@ -618,12 +740,12 @@ function renderStats(stats, theme) {
   <line x1="448" y1="20" x2="448" y2="${H - 20}" stroke="${theme.borderSoft}"/>
 
   <!-- Left header -->
-  <rect x="24" y="21" width="9" height="9" rx="1.5" fill="${theme.ink}"/>
+  <rect x="24" y="21" width="9" height="9" rx="1.5" fill="${theme.accent}"/>
   <text x="41" y="30" font-family="${FONT_MONO}" font-size="13.5" font-weight="700" fill="${theme.ink}">stats</text>
   <text x="94" y="30" font-family="${FONT_MONO}" font-size="11.5" fill="${theme.dim}">gh api graphql</text>
 
   <!-- Right header -->
-  <rect x="474" y="21" width="9" height="9" rx="1.5" fill="${theme.ink}"/>
+  <rect x="474" y="21" width="9" height="9" rx="1.5" fill="${theme.accent}"/>
   <text x="491" y="30" font-family="${FONT_MONO}" font-size="13.5" font-weight="700" fill="${theme.ink}">languages</text>
   <text x="580" y="30" font-family="${FONT_MONO}" font-size="11.5" fill="${theme.dim}">public repos</text>
 
@@ -706,12 +828,12 @@ function renderStreak(stats, theme) {
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="12" fill="${theme.bg}" stroke="${theme.border}"/>
 
   <!-- Header -->
-  <rect x="24" y="21" width="9" height="9" rx="1.5" fill="${theme.ink}"/>
+  <rect x="24" y="21" width="9" height="9" rx="1.5" fill="${theme.accent}"/>
   <text x="41" y="30" font-family="${FONT_MONO}" font-size="13.5" font-weight="700" fill="${theme.ink}">activity</text>
   <text x="118" y="30" font-family="${FONT_MONO}" font-size="12" fill="${theme.dim}">last 52 weeks</text>
 
   <text x="${W - 24}" y="30" text-anchor="end" font-family="${FONT_MONO}" font-size="12" fill="${theme.muted}">
-    <tspan fill="${theme.ink}" font-weight="700">${stats.totalContributions}</tspan> contributions  ·  longest streak <tspan fill="${theme.ink}" font-weight="700">${stats.longestStreak}d</tspan>
+    <tspan fill="${theme.accent}" font-weight="700">${stats.totalContributions}</tspan> contributions  ·  longest streak <tspan fill="${theme.accent}" font-weight="700">${stats.longestStreak}d</tspan>
   </text>
 
   <!-- Month labels -->
@@ -740,7 +862,7 @@ function renderProjectsHeader(count, theme) {
   const H = 44;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Pinned projects">
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="10" fill="${theme.bg}" stroke="${theme.border}"/>
-  <rect x="20" y="17" width="9" height="9" rx="1.5" fill="${theme.ink}"/>
+  <rect x="20" y="17" width="9" height="9" rx="1.5" fill="${theme.accent}"/>
   <text x="37" y="26" font-family="${FONT_MONO}" font-size="13.5" font-weight="700" fill="${theme.ink}">projects</text>
   <text x="114" y="26" font-family="${FONT_MONO}" font-size="12" fill="${theme.dim}">gh repo list --pinned</text>
   <text x="${W - 20}" y="26" text-anchor="end" font-family="${FONT_MONO}" font-size="11.5" fill="${theme.muted}">${count} pinned</text>
@@ -793,7 +915,7 @@ function renderProjectCard(repo, fallback, index, theme) {
   <line x1="23" y1="25" x2="29" y2="25" stroke="${theme.muted}" stroke-width="1.2"/>
   <line x1="23" y1="29" x2="28" y2="29" stroke="${theme.muted}" stroke-width="1.2"/>
 
-  <text x="40" y="31" font-family="${FONT_MONO}" font-size="14.5" font-weight="700" fill="${theme.ink}">${esc(repo.name)}</text>
+  <text x="40" y="31" font-family="${FONT_MONO}" font-size="14.5" font-weight="700" fill="${theme.accent}">${esc(repo.name)}</text>
   ${dots.join('\n  ')}
 
   <!-- Description -->
@@ -802,7 +924,7 @@ function renderProjectCard(repo, fallback, index, theme) {
 
   <!-- Bottom metadata -->
   <line x1="20" y1="102" x2="${W - 20}" y2="102" stroke="${theme.borderSoft}"/>
-  <rect x="20" y="120" width="8" height="8" rx="1.5" fill="${theme.ink}"/>
+  <rect x="20" y="120" width="8" height="8" rx="1.5" fill="${theme.accent}"/>
   <text x="34" y="128" font-family="${FONT_MONO}" font-size="11.5" font-weight="600" fill="${theme.inkSoft}">${esc(lang)}</text>
   ${tagPills.join('\n  ')}
   ${starText ? `<text x="${W - 20}" y="128" text-anchor="end" font-family="${FONT_MONO}" font-size="11.5" fill="${theme.muted}">${esc(starText)}</text>` : ''}
@@ -834,7 +956,8 @@ async function main() {
   const stats = computeStats(user);
   const pinned = (user.pinnedItems?.nodes || []).slice(0, 6);
 
-  for (const [mode, theme] of Object.entries(THEMES)) {
+  const themes = buildThemes(config.accent || 'coral');
+  for (const [mode, theme] of Object.entries(themes)) {
     fs.writeFileSync(path.join(ASSETS_DIR, `hero-${mode}.svg`), renderHero(config, matrix, theme));
     fs.writeFileSync(path.join(ASSETS_DIR, `about-${mode}.svg`), renderAbout(config, theme));
     fs.writeFileSync(path.join(ASSETS_DIR, `stack-${mode}.svg`), renderStack(config, theme));

@@ -9,56 +9,56 @@
   </style>
   <rect x="0.5" y="0.5" width="879" height="145" rx="12" fill="#fafbfc" stroke="#d0d7de"/>
 
-  <rect x="24" y="21" width="9" height="9" rx="1.5" fill="#0d1117"/>
+  <rect x="24" y="21" width="9" height="9" rx="1.5" fill="#e11d48"/>
   <text x="41" y="30" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#0d1117">stack</text>
   <text x="94" y="30" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8c959f">ls ~/stack | wc -l  # 8</text>
 
   <g class="tile" style="animation-delay:0.06s">
       <rect x="24" y="54" width="93" height="74" rx="8" fill="#f3f4f6" stroke="#d0d7de"/>
       <rect x="53.5" y="66" width="34" height="28" rx="5" fill="#eef1f4" stroke="#d0d7de"/>
-      <text x="70.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0d1117">PY</text>
+      <text x="70.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#e11d48">PY</text>
       <text x="70.5" y="112" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606a">Python</text>
     </g>
   <g class="tile" style="animation-delay:0.12s">
       <rect x="129" y="54" width="93" height="74" rx="8" fill="#f3f4f6" stroke="#d0d7de"/>
       <rect x="158.5" y="66" width="34" height="28" rx="5" fill="#eef1f4" stroke="#d0d7de"/>
-      <text x="175.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0d1117">JS</text>
+      <text x="175.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#e11d48">JS</text>
       <text x="175.5" y="112" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606a">JavaScript</text>
     </g>
   <g class="tile" style="animation-delay:0.18s">
       <rect x="234" y="54" width="93" height="74" rx="8" fill="#f3f4f6" stroke="#d0d7de"/>
       <rect x="263.5" y="66" width="34" height="28" rx="5" fill="#eef1f4" stroke="#d0d7de"/>
-      <text x="280.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0d1117">TS</text>
+      <text x="280.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#e11d48">TS</text>
       <text x="280.5" y="112" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606a">TypeScript</text>
     </g>
   <g class="tile" style="animation-delay:0.24s">
       <rect x="339" y="54" width="93" height="74" rx="8" fill="#f3f4f6" stroke="#d0d7de"/>
       <rect x="368.5" y="66" width="34" height="28" rx="5" fill="#eef1f4" stroke="#d0d7de"/>
-      <text x="385.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0d1117">PT</text>
+      <text x="385.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#e11d48">PT</text>
       <text x="385.5" y="112" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606a">PyTorch</text>
     </g>
   <g class="tile" style="animation-delay:0.30s">
       <rect x="444" y="54" width="93" height="74" rx="8" fill="#f3f4f6" stroke="#d0d7de"/>
       <rect x="473.5" y="66" width="34" height="28" rx="5" fill="#eef1f4" stroke="#d0d7de"/>
-      <text x="490.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0d1117">CV</text>
+      <text x="490.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#e11d48">CV</text>
       <text x="490.5" y="112" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606a">OpenCV</text>
     </g>
   <g class="tile" style="animation-delay:0.36s">
       <rect x="549" y="54" width="93" height="74" rx="8" fill="#f3f4f6" stroke="#d0d7de"/>
       <rect x="578.5" y="66" width="34" height="28" rx="5" fill="#eef1f4" stroke="#d0d7de"/>
-      <text x="595.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0d1117">AI</text>
+      <text x="595.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#e11d48">AI</text>
       <text x="595.5" y="112" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606a">LLMs / VLMs</text>
     </g>
   <g class="tile" style="animation-delay:0.42s">
       <rect x="654" y="54" width="93" height="74" rx="8" fill="#f3f4f6" stroke="#d0d7de"/>
       <rect x="683.5" y="66" width="34" height="28" rx="5" fill="#eef1f4" stroke="#d0d7de"/>
-      <text x="700.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0d1117">RC</text>
+      <text x="700.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#e11d48">RC</text>
       <text x="700.5" y="112" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606a">React</text>
     </g>
   <g class="tile" style="animation-delay:0.48s">
       <rect x="759" y="54" width="93" height="74" rx="8" fill="#f3f4f6" stroke="#d0d7de"/>
       <rect x="788.5" y="66" width="34" height="28" rx="5" fill="#eef1f4" stroke="#d0d7de"/>
-      <text x="805.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0d1117">SH</text>
+      <text x="805.5" y="85" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#e11d48">SH</text>
       <text x="805.5" y="112" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#57606a">Linux / Shell</text>
     </g>
 </svg>
