@@ -399,6 +399,7 @@
   <rect x="821" y="81" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.81s"/>
   <rect x="821" y="96" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.81s"/>
   <rect x="821" y="111" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.81s"/>
+  <rect x="821" y="126" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.81s"/>
 
   <!-- Footer legend -->
   <text x="730" y="182" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#484f58">Less</text>
