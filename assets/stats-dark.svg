@@ -33,7 +33,7 @@
       <rect x="34" y="98" width="46" height="8" rx="2" fill="#e11d48" class="seg" style="animation-delay:0.31s"/>
       <rect x="34" y="87" width="46" height="8" rx="2" fill="#fb7185" class="seg" style="animation-delay:0.34s"/>
       <rect x="34" y="76" width="46" height="8" rx="2" fill="#fb7185" class="seg" style="animation-delay:0.38s"/>
-      <text x="57" y="68" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#f0f6fc">27</text>
+      <text x="57" y="68" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#f0f6fc">28</text>
       <text x="57" y="204" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8b949e">contribs</text>
     </g>
   <g>
@@ -45,7 +45,7 @@
       <rect x="114" y="120" width="46" height="8" rx="2" fill="#e11d48" class="seg" style="animation-delay:0.31s"/>
       <rect x="114" y="109" width="46" height="8" rx="2" fill="#fb7185" class="seg" style="animation-delay:0.34s"/>
       <rect x="114" y="98" width="46" height="8" rx="2" fill="#fb7185" class="seg" style="animation-delay:0.38s"/>
-      <text x="137" y="90" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#f0f6fc">14</text>
+      <text x="137" y="90" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#f0f6fc">15</text>
       <text x="137" y="204" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8b949e">commits</text>
     </g>
   <g>
@@ -55,17 +55,17 @@
       <rect x="194" y="142" width="46" height="8" rx="2" fill="#9f1239" class="seg" style="animation-delay:0.31s"/>
       <rect x="194" y="131" width="46" height="8" rx="2" fill="#e11d48" class="seg" style="animation-delay:0.34s"/>
       <rect x="194" y="120" width="46" height="8" rx="2" fill="#e11d48" class="seg" style="animation-delay:0.38s"/>
-      <rect x="194" y="109" width="46" height="8" rx="2" fill="#e11d48" class="seg" style="animation-delay:0.41s"/>
+      <rect x="194" y="109" width="46" height="8" rx="2" fill="#fb7185" class="seg" style="animation-delay:0.41s"/>
       <rect x="194" y="98" width="46" height="8" rx="2" fill="#fb7185" class="seg" style="animation-delay:0.45s"/>
-      <rect x="194" y="87" width="46" height="8" rx="2" fill="#fb7185" class="seg" style="animation-delay:0.48s"/>
-      <text x="217" y="79" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#f0f6fc">16</text>
+      <text x="217" y="90" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#f0f6fc">16</text>
       <text x="217" y="204" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8b949e">repos</text>
     </g>
   <g>
       <rect x="274" y="175" width="46" height="8" rx="2" fill="#4c1124" class="seg" style="animation-delay:0.27s"/>
-      <rect x="274" y="164" width="46" height="8" rx="2" fill="#e11d48" class="seg" style="animation-delay:0.31s"/>
-      <rect x="274" y="153" width="46" height="8" rx="2" fill="#fb7185" class="seg" style="animation-delay:0.34s"/>
-      <text x="297" y="145" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#f0f6fc">2</text>
+      <rect x="274" y="164" width="46" height="8" rx="2" fill="#9f1239" class="seg" style="animation-delay:0.31s"/>
+      <rect x="274" y="153" width="46" height="8" rx="2" fill="#e11d48" class="seg" style="animation-delay:0.34s"/>
+      <rect x="274" y="142" width="46" height="8" rx="2" fill="#fb7185" class="seg" style="animation-delay:0.38s"/>
+      <text x="297" y="134" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#f0f6fc">3</text>
       <text x="297" y="204" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8b949e">stars</text>
     </g>
   <g>

@@ -15,7 +15,7 @@
   <text x="118" y="30" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#8c959f">last 52 weeks</text>
 
   <text x="856" y="30" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#57606a">
-    <tspan fill="#e11d48" font-weight="700">27</tspan> contributions  ·  longest streak <tspan fill="#e11d48" font-weight="700">4d</tspan>
+    <tspan fill="#e11d48" font-weight="700">28</tspan> contributions  ·  longest streak <tspan fill="#e11d48" font-weight="700">4d</tspan>
   </text>
 
   <!-- Month labels -->
@@ -399,7 +399,8 @@
   <rect x="821" y="81" width="12" height="12" rx="2" fill="#ebedf0" class="day" style="animation-delay:0.81s"/>
   <rect x="821" y="96" width="12" height="12" rx="2" fill="#fecdd3" class="day" style="animation-delay:0.81s"/>
   <rect x="821" y="111" width="12" height="12" rx="2" fill="#fecdd3" class="day" style="animation-delay:0.81s"/>
-  <rect x="821" y="126" width="12" height="12" rx="2" fill="#ebedf0" class="day" style="animation-delay:0.81s"/>
+  <rect x="821" y="126" width="12" height="12" rx="2" fill="#fecdd3" class="day" style="animation-delay:0.81s"/>
+  <rect x="821" y="141" width="12" height="12" rx="2" fill="#ebedf0" class="day" style="animation-delay:0.81s"/>
 
   <!-- Footer legend -->
   <text x="730" y="182" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#8c959f">Less</text>
