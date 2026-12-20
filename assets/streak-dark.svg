@@ -19,18 +19,18 @@
   </text>
 
   <!-- Month labels -->
-  <text x="86" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Jan</text>
-  <text x="146" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Feb</text>
-  <text x="206" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Mar</text>
-  <text x="281" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Apr</text>
-  <text x="341" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">May</text>
-  <text x="416" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Jun</text>
-  <text x="476" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Jul</text>
-  <text x="536" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Aug</text>
-  <text x="611" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Sep</text>
-  <text x="671" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Oct</text>
-  <text x="731" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Nov</text>
-  <text x="806" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Dec</text>
+  <text x="71" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Jan</text>
+  <text x="131" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Feb</text>
+  <text x="191" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Mar</text>
+  <text x="266" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Apr</text>
+  <text x="326" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">May</text>
+  <text x="401" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Jun</text>
+  <text x="461" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Jul</text>
+  <text x="521" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Aug</text>
+  <text x="596" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Sep</text>
+  <text x="656" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Oct</text>
+  <text x="716" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Nov</text>
+  <text x="791" y="56" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#8b949e">Dec</text>
 
   <!-- Day labels -->
   <text x="24" y="91" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#484f58">Mon</text>
@@ -147,22 +147,22 @@
   <rect x="281" y="81" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.26s"/>
   <rect x="281" y="96" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.26s"/>
   <rect x="281" y="111" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.26s"/>
-  <rect x="281" y="126" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.26s"/>
+  <rect x="281" y="126" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.26s"/>
   <rect x="281" y="141" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.26s"/>
   <rect x="281" y="156" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.26s"/>
   <rect x="296" y="66" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.28s"/>
   <rect x="296" y="81" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.28s"/>
   <rect x="296" y="96" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.28s"/>
   <rect x="296" y="111" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.28s"/>
-  <rect x="296" y="126" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.28s"/>
-  <rect x="296" y="141" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.28s"/>
+  <rect x="296" y="126" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.28s"/>
+  <rect x="296" y="141" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.28s"/>
   <rect x="296" y="156" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.28s"/>
   <rect x="311" y="66" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.29s"/>
   <rect x="311" y="81" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.29s"/>
   <rect x="311" y="96" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.29s"/>
   <rect x="311" y="111" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.29s"/>
   <rect x="311" y="126" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.29s"/>
-  <rect x="311" y="141" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.29s"/>
+  <rect x="311" y="141" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.29s"/>
   <rect x="311" y="156" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.29s"/>
   <rect x="326" y="66" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.31s"/>
   <rect x="326" y="81" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.31s"/>
@@ -171,14 +171,14 @@
   <rect x="326" y="126" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.31s"/>
   <rect x="326" y="141" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.31s"/>
   <rect x="326" y="156" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.31s"/>
-  <rect x="341" y="66" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.32s"/>
+  <rect x="341" y="66" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.32s"/>
   <rect x="341" y="81" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.32s"/>
   <rect x="341" y="96" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.32s"/>
   <rect x="341" y="111" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.32s"/>
   <rect x="341" y="126" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.32s"/>
   <rect x="341" y="141" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.32s"/>
   <rect x="341" y="156" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.32s"/>
-  <rect x="356" y="66" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.34s"/>
+  <rect x="356" y="66" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.34s"/>
   <rect x="356" y="81" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.34s"/>
   <rect x="356" y="96" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.34s"/>
   <rect x="356" y="111" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.34s"/>
@@ -357,17 +357,17 @@
   <rect x="731" y="81" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.71s"/>
   <rect x="731" y="96" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.71s"/>
   <rect x="731" y="111" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.71s"/>
-  <rect x="731" y="126" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.71s"/>
-  <rect x="731" y="141" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.71s"/>
-  <rect x="731" y="156" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.71s"/>
-  <rect x="746" y="66" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.73s"/>
+  <rect x="731" y="126" width="12" height="12" rx="2" fill="#9f1239" class="day" style="animation-delay:0.71s"/>
+  <rect x="731" y="141" width="12" height="12" rx="2" fill="#9f1239" class="day" style="animation-delay:0.71s"/>
+  <rect x="731" y="156" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.71s"/>
+  <rect x="746" y="66" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.73s"/>
   <rect x="746" y="81" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.73s"/>
   <rect x="746" y="96" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.73s"/>
   <rect x="746" y="111" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.73s"/>
-  <rect x="746" y="126" width="12" height="12" rx="2" fill="#9f1239" class="day" style="animation-delay:0.73s"/>
-  <rect x="746" y="141" width="12" height="12" rx="2" fill="#9f1239" class="day" style="animation-delay:0.73s"/>
-  <rect x="746" y="156" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.73s"/>
-  <rect x="761" y="66" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.74s"/>
+  <rect x="746" y="126" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.73s"/>
+  <rect x="746" y="141" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.73s"/>
+  <rect x="746" y="156" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.73s"/>
+  <rect x="761" y="66" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.74s"/>
   <rect x="761" y="81" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.74s"/>
   <rect x="761" y="96" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.74s"/>
   <rect x="761" y="111" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.74s"/>
@@ -387,21 +387,15 @@
   <rect x="791" y="111" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.78s"/>
   <rect x="791" y="126" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.78s"/>
   <rect x="791" y="141" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.78s"/>
-  <rect x="791" y="156" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.78s"/>
-  <rect x="806" y="66" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.79s"/>
+  <rect x="791" y="156" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.78s"/>
+  <rect x="806" y="66" width="12" height="12" rx="2" fill="#fb7185" class="day" style="animation-delay:0.79s"/>
   <rect x="806" y="81" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.79s"/>
-  <rect x="806" y="96" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.79s"/>
-  <rect x="806" y="111" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.79s"/>
-  <rect x="806" y="126" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.79s"/>
+  <rect x="806" y="96" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.79s"/>
+  <rect x="806" y="111" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.79s"/>
+  <rect x="806" y="126" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.79s"/>
   <rect x="806" y="141" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.79s"/>
-  <rect x="806" y="156" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.79s"/>
-  <rect x="821" y="66" width="12" height="12" rx="2" fill="#fb7185" class="day" style="animation-delay:0.81s"/>
-  <rect x="821" y="81" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.81s"/>
-  <rect x="821" y="96" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.81s"/>
-  <rect x="821" y="111" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.81s"/>
-  <rect x="821" y="126" width="12" height="12" rx="2" fill="#4c1124" class="day" style="animation-delay:0.81s"/>
-  <rect x="821" y="141" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.81s"/>
-  <rect x="821" y="156" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.81s"/>
+  <rect x="806" y="156" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.79s"/>
+  <rect x="821" y="66" width="12" height="12" rx="2" fill="#161b22" class="day" style="animation-delay:0.81s"/>
 
   <!-- Footer legend -->
   <text x="730" y="182" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#484f58">Less</text>
